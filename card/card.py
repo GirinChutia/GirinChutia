@@ -1,0 +1,88 @@
+"""Draws the card at the top of the profile.
+
+    GITHUB_TOKEN=$(gh auth token) python3 card/card.py
+    python3 card/card.py --move joyful --say "happy pongal!" --out /tmp/preview
+
+world.py decides what Iris reacts to and iris.py draws it. Standard library only.
+"""
+import argparse
+import base64
+import datetime as dt
+import html
+import os
+
+import iris
+import world
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+NAME = "Girin Chutia"
+ROLE = "Senior ML Engineer"
+FIELDS = "Agentic systems, generative media, computer vision"
+
+W, H = 830, 300
+THEMES = {
+    "light": dict(paper="#f5f2ec", text="#2a2630", bubble="#ffffff", glow="#f0dcbd"),
+    "dark": dict(paper="#17161b", text="#f1ece2", bubble="#322d3d", glow="#6a4d36"),
+}
+
+
+def bubble(words, t):
+    w = len(words) * 7.7 + 30
+    return ('<g class="say"><path d="M612 70l26 24-4-30z" fill="%s"/><rect x="%.0f" y="38" width="%.0f" height="38" rx="13" fill="%s"/>'
+            '<text x="%.0f" y="62" font-size="15" text-anchor="middle" fill="%s">%s</text></g>'
+            % (t["bubble"], 640 - w, w, t["bubble"], 640 - w / 2, t["text"], html.escape(words)))
+
+
+def card(theme, move, words):
+    t = THEMES[theme]
+    with open(os.path.join(HERE, "bricolage.woff2"), "rb") as f:
+        font = base64.b64encode(f.read()).decode()
+    label = "%s, %s. %s. Iris, a small robot, says: %s" % (NAME, ROLE, FIELDS, words)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{html.escape(label)}">
+<style>
+@font-face{{font-family:Bricolage;font-weight:200 800;src:url(data:font/woff2;base64,{font}) format("woff2")}}
+text{{font-family:Bricolage,"Helvetica Neue",Arial,sans-serif;font-weight:500}}
+.say{{transform-origin:634px 80px;animation:say .4s cubic-bezier(.2,1.5,.4,1) 1.2s both}}@keyframes say{{from{{transform:scale(.3);opacity:0}}}}
+{iris.css(move)}
+@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}
+</style>
+{iris.defs()}
+<radialGradient id="glow"><stop stop-color="{t["glow"]}" stop-opacity=".6"/><stop offset="1" stop-color="{t["glow"]}" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="{W}" height="{H}" rx="22"/></clipPath>
+<g clip-path="url(#card)">
+<rect width="{W}" height="{H}" fill="{t["paper"]}"/>
+<ellipse cx="712" cy="190" rx="260" ry="190" fill="url(#glow)"/>
+<text x="42" y="140" style="font-weight:700" font-size="56" letter-spacing="-1.8" fill="{t["text"]}">{NAME}</text>
+<text x="44" y="184" font-size="20" fill="{t["text"]}">{ROLE}</text>
+<text x="44" y="212" font-size="16" fill="{t["text"]}" opacity=".62">{FIELDS}</text>
+<g transform="translate(710 242)">{iris.draw(move)}</g>
+{bubble(words, t)}
+</g>
+</svg>
+'''
+
+
+def main():
+    args = argparse.ArgumentParser(description="Draw the profile card.")
+    args.add_argument("--user", default="GirinChutia")
+    args.add_argument("--out", default=HERE)
+    args.add_argument("--move", choices=iris.MOVES, help="try a move, without asking GitHub")
+    args.add_argument("--say", default="hey.", help="what Iris says with --move")
+    args = args.parse_args()
+    if args.move:
+        move, words = args.move, args.say
+    else:
+        token = os.environ.get("GITHUB_TOKEN")
+        if not token:
+            raise SystemExit("set GITHUB_TOKEN, or use --move")
+        move, words = world.react(world.ask(args.user, token), args.user, dt.datetime.now(world.INDIA))
+    os.makedirs(args.out, exist_ok=True)
+    for theme in THEMES:
+        with open(os.path.join(args.out, "card-%s.svg" % theme), "w", encoding="utf-8") as f:
+            f.write(card(theme, move, words))
+    print("%s: %s" % (move, words))
+
+
+if __name__ == "__main__":
+    main()

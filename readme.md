@@ -1,6 +1,20 @@
+<a href="https://girinchutia.github.io">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="card/card-dark.svg">
+  <img alt="Girin Chutia, Senior ML Engineer. Iris, a small robot, keeps me company." src="card/card-light.svg" width="830">
+</picture>
+</a>
+
+<p>
+  <a href="https://girinchutia.github.io">Website</a> ·
+  <a href="https://girinchutia.github.io/Girin_Chutia_CV.pdf">CV</a> ·
+  <a href="https://linkedin.com/in/girin-c-62023a105">LinkedIn</a> ·
+  <a href="mailto:girin.iitm@gmail.com">Email</a>
+</p>
+
 # Hi, I'm Girin 👋
 
-Welcome to my GitHub portfolio! I’m an AI Engineer currently working on Computer Vision & Deep Learning. Feel free to explore my work and reach out at [girin.iitm@gmail.com](mailto:girin.iitm@gmail.com).
+Welcome to my GitHub portfolio! I’m a Senior ML Engineer working on agentic systems, generative media and computer vision. Feel free to explore my work and reach out at [girin.iitm@gmail.com](mailto:girin.iitm@gmail.com).
 
 ---
 
