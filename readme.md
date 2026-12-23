@@ -5,7 +5,7 @@
 </picture>
 </a>
 
-<sub>Iris is my little robot companion. It cheers when I ship an update, start a project or get a star.</sub>
+<sub><a href="https://github.com/GirinChutia/iris-companion">Iris</a> is my little robot companion. It cheers when I ship an update, start a project or get a star.</sub>
 
 **[Website](https://girinchutia.github.io)** · **[CV](https://girinchutia.github.io/Girin_Chutia_CV.pdf)** · **[LinkedIn](https://linkedin.com/in/girin-c-62023a105)** · **[Email](mailto:girin.iitm@gmail.com)**
 
