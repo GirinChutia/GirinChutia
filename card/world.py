@@ -10,8 +10,8 @@ DIWALI = {"2026-11-08", "2027-10-29", "2028-10-17", "2029-11-05", "2030-10-26", 
 
 QUERY = """query($u:String!){user(login:$u){
   pullRequests(states:MERGED,first:20,orderBy:{field:UPDATED_AT,direction:DESC}){nodes{mergedAt baseRepository{name isPrivate}}}
-  repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC,orderBy:{field:PUSHED_AT,direction:DESC}){nodes{
-    name createdAt stargazers(last:2,orderBy:{field:STARRED_AT,direction:ASC}){edges{starredAt node{login}}}}}}}"""
+  repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC,orderBy:{field:PUSHED_AT,direction:DESC}){
+    nodes{name createdAt stargazerCount}}}}"""
 
 
 def ask(user, token):
@@ -38,7 +38,15 @@ def festival(today):
     return None
 
 
-def news(found, user):
+def count_stars(found, before, now):
+    """The workflow's token can't read who starred what, so a new star is a total that went up."""
+    total = sum(repo["stargazerCount"] for repo in found["repositories"]["nodes"])
+    if total > before.get("total", total):
+        return {"total": total, "latest": now.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+    return dict(before, total=total)
+
+
+def news(found, user, stars):
     """Every (time, move, words) worth a reaction."""
     def ours(repo):   # the profile's own repository changes whenever the card does, so it says nothing
         return repo and not repo.get("isPrivate") and repo["name"].lower() != user.lower()
@@ -49,17 +57,16 @@ def news(found, user):
     for repo in found["repositories"]["nodes"]:
         if ours(repo):
             yield repo["createdAt"], "excited", "new idea!"
-            for star in repo["stargazers"]["edges"]:
-                if star["node"]["login"].lower() != user.lower():
-                    yield star["starredAt"], "joyful", "thank you!"
+    if stars.get("latest"):
+        yield stars["latest"], "joyful", "thank you!"
 
 
-def react(found, user, now):
+def react(found, user, stars, now):
     """A festival comes first, then the latest news, then an ordinary day."""
     greeting = festival(now.date())
     if greeting:
         return "joyful", greeting
-    latest = max(news(found, user), default=None)
+    latest = max(news(found, user, stars), default=None)
     if latest and now - dt.datetime.fromisoformat(latest[0].replace("Z", "+00:00")) < NEWS:
         return latest[1:]
     return "chill", "hey."

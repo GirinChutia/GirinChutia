@@ -9,12 +9,14 @@ import argparse
 import base64
 import datetime as dt
 import html
+import json
 import os
 
 import iris
 import world
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+STARS = os.path.join(HERE, "stars.json")   # the total last time, and when it last went up
 
 NAME = "Girin Chutia"
 ROLE = "Senior ML Engineer"
@@ -76,7 +78,17 @@ def main():
         token = os.environ.get("GITHUB_TOKEN")
         if not token:
             raise SystemExit("set GITHUB_TOKEN, or use --move")
-        move, words = world.react(world.ask(args.user, token), args.user, dt.datetime.now(world.INDIA))
+        now = dt.datetime.now(world.INDIA)
+        found = world.ask(args.user, token)
+        before = {}
+        if os.path.exists(STARS):
+            with open(STARS, encoding="utf-8") as f:
+                before = json.load(f)
+        stars = world.count_stars(found, before, now)
+        move, words = world.react(found, args.user, stars, now)
+        if args.out == HERE:
+            with open(STARS, "w", encoding="utf-8") as f:
+                f.write(json.dumps(stars) + "\n")
     os.makedirs(args.out, exist_ok=True)
     for theme in THEMES:
         with open(os.path.join(args.out, "card-%s.svg" % theme), "w", encoding="utf-8") as f:
