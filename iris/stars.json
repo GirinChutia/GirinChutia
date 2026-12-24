@@ -1,0 +1,71 @@
+{
+ "counts": {
+  "Detectron2-ObjectDetection-Training": 0,
+  "ESPCN_pytorch_lighting": 0,
+  "FasterRCNN-Torchvision-FineTuning": 20,
+  "France2English-Translation-Seq2Seq-NLP": 0,
+  "GirinChutia": 0,
+  "GirinChutia.github.io": 0,
+  "IndCurr": 4,
+  "LiveCell-Segmentation": 1,
+  "Misahub-Capsule-Vision-2024-Solution-eAI": 0,
+  "NCVPRIPG2023_SummerChallengeOnWriterVerification_TeamInkSq": 0,
+  "NSIS-Installer": 0,
+  "Object-Detection-Inference-Interface": 2,
+  "SAM_ONNX": 1,
+  "SegUEC": 0,
+  "StableDiffusion-FineTune-Dreambooth": 0,
+  "YOLOX-Fast-Inference": 0,
+  "YoloX-Openvino": 0,
+  "fastapi_object_detection": 0,
+  "iris-companion": 0,
+  "mAP-from-scratch": 0,
+  "simgents": 0
+ },
+ "plant": {
+  "waterings": 1,
+  "last": "2026-12-24"
+ },
+ "news": [
+  [
+   "Shellvetica",
+   "https://eieio.games/shellvetica/"
+  ],
+  [
+   "We are entering the software singularity",
+   "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+  ],
+  [
+   "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "https://micjm.com/blog/opus-5.6-most-condescending/"
+  ],
+  [
+   "Tracking HN sentiment on AI labs and their models",
+   "https://www.adriankrebs.ch/hn-lab-sentiment/"
+  ],
+  [
+   "A sonnet for another machine",
+   "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+  ],
+  [
+   "Beating optimized CUDA with ordinary Rust",
+   "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+  ],
+  [
+   "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "https://devin.ai/blog/neon-vs-opus"
+  ],
+  [
+   "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "https://www.fermionresearch.com/research/neutrino-2/"
+  ],
+  [
+   "Paged Out Issue #10 [pdf]",
+   "https://pagedout.institute/download/PagedOut_010.pdf"
+  ],
+  [
+   "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+   "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e"
+  ]
+ ]
+}
