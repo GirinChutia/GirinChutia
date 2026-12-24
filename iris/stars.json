@@ -32,10 +32,6 @@
    "https://eieio.games/shellvetica/"
   ],
   [
-   "We are entering the software singularity",
-   "https://borischerny.com/ai/2026/12/21/software-singularity.html"
-  ],
-  [
    "Jensen Huang says Nvidia will now be a frontier AI model company",
    "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
   ],
@@ -44,8 +40,12 @@
    "https://www.fermionresearch.com/research/neutrino-2/"
   ],
   [
-   "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "https://micjm.com/blog/opus-5.6-most-condescending/"
+   "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+  ],
+  [
+   "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
   ]
  ]
 }
