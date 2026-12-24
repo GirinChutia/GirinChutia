@@ -17,9 +17,9 @@
 </details>
 <!-- /iris:news -->
 
-**[Website](https://girinchutia.github.io)** · **[CV](https://girinchutia.github.io/Girin_Chutia_CV.pdf)** · **[LinkedIn](https://linkedin.com/in/girin-c-62023a105)** · **[Email](mailto:girin.iitm@gmail.com)**
-
 # Hi, I'm Girin 👋
+
+**[Website](https://girinchutia.github.io)** · **[CV](https://girinchutia.github.io/Girin_Chutia_CV.pdf)** · **[LinkedIn](https://linkedin.com/in/girin-c-62023a105)** · **[Email](mailto:girin.iitm@gmail.com)**
 
 Welcome to my GitHub portfolio! I'm a Senior ML Engineer working on agentic systems, generative media and computer vision. Feel free to explore my work and reach out at [girin.iitm@gmail.com](mailto:girin.iitm@gmail.com).
 
