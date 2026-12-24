@@ -1,0 +1,77 @@
+name: iris
+on:
+  schedule:
+    # 6:07, 12:07, 18:07 and 22:07 in Chennai: the news, the plant, a song and a quiet one.
+    - cron: "37 0,6,12,16 * * *"
+  push:
+    # And whenever something below changes.
+    paths: [.github/workflows/iris.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: iris
+jobs:
+  iris:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: GirinChutia/iris-companion@main
+        with:
+          name: Girin Chutia
+          role: Senior ML Engineer
+          fields: Agentic systems, generative media, computer vision
+          timezone: Asia/Kolkata
+          news: on
+          # The days with a year move, so they need new lines for 2028. The two Eids can shift by a day with the moon.
+          holidays: |
+            12-31 happy new year!
+            01-01 happy new year!
+            01-13 happy lohri!
+            01-14 happy pongal!
+            01-15 happy pongal!
+            01-26 happy republic day!
+            02-14 happy valentine's day!
+            03-17 happy st. patrick's day!
+            04-14 happy baisakhi & bihu!
+            06-19 happy juneteenth!
+            07-04 happy 4th of july!
+            08-15 happy independence day!
+            10-02 happy gandhi jayanti!
+            10-31 happy halloween!
+            12-25 merry christmas!
+            2027-02-11 happy vasant panchami!
+            2027-02-15 happy presidents' day!
+            2027-03-06 happy maha shivaratri!
+            2027-03-10 eid mubarak!
+            2027-03-22 happy holi!
+            2027-03-28 happy easter!
+            2027-04-07 happy ugadi & gudi padwa!
+            2027-04-15 happy ram navami!
+            2027-04-19 happy mahavir jayanti!
+            2027-05-09 happy mother's day!
+            2027-05-17 eid mubarak!
+            2027-05-20 happy buddha purnima!
+            2027-06-20 happy father's day!
+            2027-08-17 happy raksha bandhan!
+            2027-08-25 happy janmashtami!
+            2027-09-04 happy ganesh chaturthi!
+            2027-09-06 happy labor day!
+            2027-09-12 happy onam!
+            2027-09-30 happy navratri!
+            2027-10-07 happy durga puja!
+            2027-10-09 happy dussehra!
+            2027-10-29 happy diwali!
+            2027-11-14 happy guru nanak jayanti!
+            2027-11-25 happy thanksgiving!
+            2028-03-11 happy holi!
+            2028-10-17 happy diwali!
+            2029-03-01 happy holi!
+            2029-11-05 happy diwali!
+            2030-03-20 happy holi!
+            2030-10-26 happy diwali!
+            2031-03-09 happy holi!
+            2031-11-14 happy diwali!
+            2032-11-02 happy diwali!

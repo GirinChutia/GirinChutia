@@ -1,11 +1,11 @@
-<a href="https://girinchutia.github.io">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="card/card-dark.svg">
-  <img alt="Girin Chutia, Senior ML Engineer. Iris, a small robot, keeps me company." src="card/card-light.svg" width="830">
-</picture>
+<a href="iris/news.md">
+<img alt="Girin Chutia, Senior ML Engineer. Iris, a small robot, keeps me company." src="iris/light.svg" width="830">
 </a>
 
-<sub><a href="https://github.com/GirinChutia/iris-companion">Iris</a> is my little robot companion. It cheers when I ship an update, start a project or get a star.</sub>
+<sub><a href="https://github.com/GirinChutia/iris-companion">Iris</a> is my little robo companion. It cheers when I ship an update, start a project or get a star. The rest of the day it reads the news, waters its plant and listens to music.</sub>
+
+<!-- iris:news -->
+<!-- /iris:news -->
 
 **[Website](https://girinchutia.github.io)** · **[CV](https://girinchutia.github.io/Girin_Chutia_CV.pdf)** · **[LinkedIn](https://linkedin.com/in/girin-c-62023a105)** · **[Email](mailto:girin.iitm@gmail.com)**
 
