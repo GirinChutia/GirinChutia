@@ -2,7 +2,7 @@
 <img alt="Girin Chutia, Senior ML Engineer. Iris, a small robot, keeps me company." src="iris/light.svg" width="830">
 </a>
 
-<sub><a href="https://github.com/GirinChutia/iris-companion">Iris</a> is my little robo companion. It cheers when I ship an update, start a project or get a star. The rest of the day it reads the news, waters its plant and listens to music.</sub>
+<sub><a href="https://github.com/GirinChutia/iris-companion">Iris</a> is my little robo companion. It cheers when I ship, waters its plant, listens to music and reads the news.</sub>
 
 <!-- iris:news -->
 <details>
@@ -19,9 +19,14 @@
 
 # Hi, I'm Girin 👋
 
-**[Website](https://girinchutia.github.io)** · **[CV](https://girinchutia.github.io/Girin_Chutia_CV.pdf)** · **[LinkedIn](https://linkedin.com/in/girin-c-62023a105)** · **[Email](mailto:girin.iitm@gmail.com)**
-
 Welcome to my GitHub portfolio! I'm a Senior ML Engineer working on agentic systems, generative media and computer vision. Feel free to explore my work and reach out at [girin.iitm@gmail.com](mailto:girin.iitm@gmail.com).
+
+<p>
+<a href="https://girinchutia.github.io" title="Website"><img alt="Website" src="icons/website.svg" width="40" height="40"></a>&nbsp;
+<a href="https://girinchutia.github.io/Girin_Chutia_CV.pdf" title="CV"><img alt="CV" src="icons/cv.svg" width="40" height="40"></a>&nbsp;
+<a href="https://linkedin.com/in/girin-c-62023a105" title="LinkedIn"><img alt="LinkedIn" src="icons/linkedin.svg" width="40" height="40"></a>&nbsp;
+<a href="mailto:girin.iitm@gmail.com" title="Email"><img alt="Email" src="icons/email.svg" width="40" height="40"></a>
+</p>
 
 ## 🚀 Achievements & Recognitions
 
