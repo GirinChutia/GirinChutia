@@ -25,10 +25,10 @@
 Welcome to my GitHub portfolio! I'm a Senior ML Engineer working on agentic systems, generative media and computer vision. Feel free to explore my work and reach out at [girin.iitm@gmail.com](mailto:girin.iitm@gmail.com).
 
 <p>
-<a href="https://girinchutia.github.io" title="Website"><img alt="Website" src="icons/website.svg" width="40" height="40"></a>&nbsp;
-<a href="https://girinchutia.github.io/Girin_Chutia_CV.pdf" title="CV"><img alt="CV" src="icons/cv.svg" width="40" height="40"></a>&nbsp;
-<a href="https://linkedin.com/in/girin-c-62023a105" title="LinkedIn"><img alt="LinkedIn" src="icons/linkedin.svg" width="40" height="40"></a>&nbsp;
-<a href="mailto:girin.iitm@gmail.com" title="Email"><img alt="Email" src="icons/email.svg" width="40" height="40"></a>
+<a href="https://girinchutia.github.io" title="Website"><picture><source media="(prefers-color-scheme: dark)" srcset="links/website-dark.svg"><img alt="Website" src="links/website-light.svg" height="24"></picture></a>&emsp;
+<a href="https://girinchutia.github.io/Girin_Chutia_CV.pdf" title="CV"><picture><source media="(prefers-color-scheme: dark)" srcset="links/cv-dark.svg"><img alt="CV" src="links/cv-light.svg" height="24"></picture></a>&emsp;
+<a href="https://linkedin.com/in/girin-c-62023a105" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="links/linkedin-dark.svg"><img alt="LinkedIn" src="links/linkedin-light.svg" height="24"></picture></a>&emsp;
+<a href="mailto:girin.iitm@gmail.com" title="Email"><picture><source media="(prefers-color-scheme: dark)" srcset="links/email-dark.svg"><img alt="Email" src="links/email-light.svg" height="24"></picture></a>
 </p>
 
 ## 🚀 Achievements & Recognitions
