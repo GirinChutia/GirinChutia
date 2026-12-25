@@ -1,8 +1,11 @@
 <a href="iris/news.md">
-<img alt="Girin Chutia, Senior ML Engineer. Iris, a small robot, keeps me company." src="iris/light.svg" width="830">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="iris/dark.svg">
+  <img alt="Girin Chutia, Senior ML Engineer. Iris, my tiny housemate, keeps me company." src="iris/light.svg" width="830">
+</picture>
 </a>
 
-<sub><a href="https://github.com/GirinChutia/iris-companion">Iris</a> is my little robo companion. It cheers when I ship, waters its plant, listens to music and reads the news.</sub>
+<sub><a href="https://github.com/GirinChutia/iris-companion">Iris</a> is my tiny housemate. It cheers when I ship, waters its plant, listens to music and reads the news.</sub>
 
 <!-- iris:news -->
 <details>
