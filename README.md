@@ -9,7 +9,7 @@
 
 <!-- iris:news -->
 <details>
-<summary><sub>Top 5 news curated by Iris today</sub></summary>
+<summary>Top 5 news curated by Iris today</summary>
 <ol>
 <li><a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">Open-source AI backers are organizing for a Washington fight</a> <sub>semafor.com</sub></li>
 <li><a href="https://eieio.games/shellvetica/">Shellvetica</a> <sub>eieio.games</sub></li>
