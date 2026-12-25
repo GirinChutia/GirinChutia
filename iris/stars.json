@@ -28,6 +28,10 @@
  },
  "news": [
   [
+   "Open-source AI backers are organizing for a Washington fight",
+   "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+  ],
+  [
    "Shellvetica",
    "https://eieio.games/shellvetica/"
   ],
@@ -36,16 +40,12 @@
    "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
   ],
   [
-   "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-   "https://www.fermionresearch.com/research/neutrino-2/"
+   "Getting Started with Open Models",
+   "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
   ],
   [
    "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
    "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
-  ],
-  [
-   "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
   ]
  ]
 }
