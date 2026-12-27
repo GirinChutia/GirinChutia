@@ -23,29 +23,29 @@
   "simgents": 0
  },
  "plant": {
-  "waterings": 4,
-  "last": "2026-12-27"
+  "waterings": 5,
+  "last": "2026-12-28"
  },
  "news": [
-  [
-   "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
-  ],
-  [
-   "The bitter lesson of biology: Compute doesn't always win",
-   "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"
-  ],
   [
    "Filling arbitrary shapes with non-overlapping procedural floral patterns",
    "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
   ],
   [
-   "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"
+   "New Collision Attacks on SHA-512",
+   "https://eprint.iacr.org/2026/3595"
   ],
   [
-   "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-   "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/"
+   "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "https://www.nippon.com/en/articles/-/58275"
+  ],
+  [
+   "Pulling Up the Ladder, Locking Down the Future",
+   "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+  ],
+  [
+   "Asahi Linux Progress Linux 7.4",
+   "https://asahilinux.org/2026/12/progress-report-7-4/"
   ]
  ]
 }

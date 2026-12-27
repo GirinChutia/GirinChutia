@@ -26,11 +26,11 @@ I'm a Senior ML Engineer working on agentic systems, generative media and comput
 <details>
 <summary>Top 5 news curated by Iris today</summary>
 <ol>
-<li><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Frontier AI arrives in laptop-sized open models approximately 11 months later</a> <sub>epoch.ai</sub></li>
-<li><a href="https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology">The bitter lesson of biology: Compute doesn&#x27;t always win</a> <sub>aaronfeller.substack.com</sub></li>
 <li><a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">Filling arbitrary shapes with non-overlapping procedural floral patterns</a> <sub>media.mit.edu</sub></li>
-<li><a href="https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial">Pill designed to remove radioactive metals well tolerated in first human trial</a> <sub>michiganmedicine.org</sub></li>
-<li><a href="https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/">Pebble mosaic found at the school where Aristotle taught Alexander the Great</a> <sub>archaeologymag.com</sub></li>
+<li><a href="https://eprint.iacr.org/2026/3595">New Collision Attacks on SHA-512</a> <sub>eprint.iacr.org</sub></li>
+<li><a href="https://www.nippon.com/en/articles/-/58275">Japan&#x27;s word of the year is &#x27;gyurareru&#x27;, a term for losing your job to AI</a> <sub>nippon.com</sub></li>
+<li><a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">Pulling Up the Ladder, Locking Down the Future</a> <sub>joshstrange.com</sub></li>
+<li><a href="https://asahilinux.org/2026/12/progress-report-7-4/">Asahi Linux Progress Linux 7.4</a> <sub>asahilinux.org</sub></li>
 </ol>
 </details>
 <!-- /iris:news -->
