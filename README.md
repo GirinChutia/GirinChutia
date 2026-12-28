@@ -26,11 +26,11 @@ I'm a Senior ML Engineer working on agentic systems, generative media and comput
 <details>
 <summary>Top 5 news curated by Iris today</summary>
 <ol>
-<li><a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/">Pulling up the ladder, locking down the future</a> <sub>joshstrange.com</sub></li>
 <li><a href="https://twitter.com/addyosmani/status/2137276318526148657">Anthropic engineer confirms putting a trojan in Claude Desktop</a> <sub>twitter.com</sub></li>
-<li><a href="https://eprint.iacr.org/2026/3595">New Collision Attacks on SHA-512</a> <sub>eprint.iacr.org</sub></li>
-<li><a href="http://chunkofcoal.com/posts/gpu-json/">JSON Huang: an algorithm for parsing JSON on GPUs</a> <sub>chunkofcoal.com</sub></li>
-<li><a href="https://asahilinux.org/2026/12/progress-report-7-4/">Asahi Linux Progress Linux 7.4</a> <sub>asahilinux.org</sub></li>
+<li><a href="https://twitter.com/centendwiz/status/2137249654743941211">Anthropic is stealing researchers&#x27; work and banning their accounts?</a> <sub>twitter.com</sub></li>
+<li><a href="https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1">US launches airstrikes on Cuba</a> <sub>apnews.com</sub></li>
+<li><a href="https://de-claude.net/">Time to DeClaude</a> <sub>de-claude.net</sub></li>
+<li><a href="https://github.com/fournarin/claymation">Claymation with Three.js</a> <sub>github.com</sub></li>
 </ol>
 </details>
 <!-- /iris:news -->

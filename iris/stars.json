@@ -28,24 +28,24 @@
  },
  "news": [
   [
-   "Pulling up the ladder, locking down the future",
-   "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
-  ],
-  [
    "Anthropic engineer confirms putting a trojan in Claude Desktop",
    "https://twitter.com/addyosmani/status/2137276318526148657"
   ],
   [
-   "New Collision Attacks on SHA-512",
-   "https://eprint.iacr.org/2026/3595"
+   "Anthropic is stealing researchers' work and banning their accounts?",
+   "https://twitter.com/centendwiz/status/2137249654743941211"
   ],
   [
-   "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "http://chunkofcoal.com/posts/gpu-json/"
+   "US launches airstrikes on Cuba",
+   "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
   ],
   [
-   "Asahi Linux Progress Linux 7.4",
-   "https://asahilinux.org/2026/12/progress-report-7-4/"
+   "Time to DeClaude",
+   "https://de-claude.net/"
+  ],
+  [
+   "Claymation with Three.js",
+   "https://github.com/fournarin/claymation"
   ]
  ]
 }
