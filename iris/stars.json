@@ -28,20 +28,20 @@
  },
  "news": [
   [
-   "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-   "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+   "Pulling up the ladder, locking down the future",
+   "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+  ],
+  [
+   "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "https://twitter.com/addyosmani/status/2137276318526148657"
   ],
   [
    "New Collision Attacks on SHA-512",
    "https://eprint.iacr.org/2026/3595"
   ],
   [
-   "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "https://www.nippon.com/en/articles/-/58275"
-  ],
-  [
-   "Pulling Up the Ladder, Locking Down the Future",
-   "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+   "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "http://chunkofcoal.com/posts/gpu-json/"
   ],
   [
    "Asahi Linux Progress Linux 7.4",
