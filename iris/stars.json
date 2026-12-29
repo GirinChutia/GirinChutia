@@ -28,24 +28,24 @@
  },
  "news": [
   [
-   "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "https://twitter.com/addyosmani/status/2137276318526148657"
-  ],
-  [
-   "Anthropic is stealing researchers' work and banning their accounts?",
-   "https://twitter.com/centendwiz/status/2137249654743941211"
+   "Time to DeClaude",
+   "https://de-claude.net/"
   ],
   [
    "US launches airstrikes on Cuba",
    "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
   ],
   [
-   "Time to DeClaude",
-   "https://de-claude.net/"
+   "Check if Claude Desktop's hidden device check ran on your computer",
+   "https://github.com/LayoutXML/Umber-Finch-check"
   ],
   [
    "Claymation with Three.js",
    "https://github.com/fournarin/claymation"
+  ],
+  [
+   "Linux man-pages are no longer maintained due to lack of funding",
+   "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
   ]
  ]
 }
