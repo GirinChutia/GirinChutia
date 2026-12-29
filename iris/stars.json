@@ -23,29 +23,29 @@
   "simgents": 0
  },
  "plant": {
-  "waterings": 5,
-  "last": "2026-12-28"
+  "waterings": 6,
+  "last": "2026-12-29"
  },
  "news": [
   [
-   "Time to DeClaude",
-   "https://de-claude.net/"
+   "Unauthorized exfiltration from a testing environment",
+   "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
   ],
   [
-   "US launches airstrikes on Cuba",
-   "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
+   "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "https://twitter.com/dennisivy11/status/2137618379943084101"
   ],
   [
-   "Check if Claude Desktop's hidden device check ran on your computer",
-   "https://github.com/LayoutXML/Umber-Finch-check"
+   "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
   ],
   [
-   "Claymation with Three.js",
-   "https://github.com/fournarin/claymation"
+   "Anthropic removes Claude feature that silently scanned your devices",
+   "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
   ],
   [
-   "Linux man-pages are no longer maintained due to lack of funding",
-   "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+   "Europe's Electricity, Live",
+   "https://380kv.eu/"
   ]
  ]
 }
