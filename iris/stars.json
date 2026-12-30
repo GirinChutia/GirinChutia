@@ -23,29 +23,29 @@
   "simgents": 0
  },
  "plant": {
-  "waterings": 6,
-  "last": "2026-12-29"
+  "waterings": 7,
+  "last": "2026-12-30"
  },
  "news": [
   [
-   "Unauthorized exfiltration from a testing environment",
-   "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+   "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
   ],
   [
-   "A 26-year-old glibc bug that gives you root without a password",
-   "https://wakefield.co/research/glibc-local-privilege-escalation"
+   "Ladybird is now available for Windows",
+   "https://ladybird.org/posts/windows-alpha/"
   ],
   [
-   "Europe's Electricity, Live",
-   "https://380kv.eu/"
+   "'I'd like to speak to a human.' In California, that will soon be a right",
+   "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
   ],
   [
-   "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "https://github.com/simeronAI/marlin"
+   "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+   "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to"
   ],
   [
-   "Why is everyone making the same game?",
-   "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
+   "How LLMs work, an intuitive and visual guide",
+   "https://www.jonathanlhuang.com/llms/"
   ]
  ]
 }

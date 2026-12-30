@@ -1,11 +1,11 @@
 # Top 5 news curated by Iris today
 
 <ol>
-<li><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a> <sub>blog.google</sub></li>
-<li><a href="https://wakefield.co/research/glibc-local-privilege-escalation">A 26-year-old glibc bug that gives you root without a password</a> <sub>wakefield.co</sub></li>
-<li><a href="https://380kv.eu/">Europe&#x27;s Electricity, Live</a> <sub>380kv.eu</sub></li>
-<li><a href="https://github.com/simeronAI/marlin">Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</a> <sub>github.com</sub></li>
-<li><a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/">Why is everyone making the same game?</a> <sub>hkattelu.com</sub></li>
+<li><a href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072">Claude Opus 5.6 silently sabotaged project over its own ethical judgments</a> <sub>twitter.com</sub></li>
+<li><a href="https://ladybird.org/posts/windows-alpha/">Ladybird is now available for Windows</a> <sub>ladybird.org</sub></li>
+<li><a href="https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/">&#x27;I&#x27;d like to speak to a human.&#x27; In California, that will soon be a right</a> <sub>washingtonpost.com</sub></li>
+<li><a href="https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to">1700 rave tapes from 1988-1995 uploaded to Internet Archive</a> <sub>reddit.com</sub></li>
+<li><a href="https://www.jonathanlhuang.com/llms/">How LLMs work, an intuitive and visual guide</a> <sub>jonathanlhuang.com</sub></li>
 </ol>
 
 From the front page of [Hacker News](https://news.ycombinator.com).
