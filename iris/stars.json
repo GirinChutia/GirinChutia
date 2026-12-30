@@ -32,20 +32,20 @@
    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
   ],
   [
-   "I'm starting to feel like I need a lawyer present when talking to Claude",
-   "https://twitter.com/dennisivy11/status/2137618379943084101"
-  ],
-  [
-   "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
-  ],
-  [
-   "Anthropic removes Claude feature that silently scanned your devices",
-   "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+   "A 26-year-old glibc bug that gives you root without a password",
+   "https://wakefield.co/research/glibc-local-privilege-escalation"
   ],
   [
    "Europe's Electricity, Live",
    "https://380kv.eu/"
+  ],
+  [
+   "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "https://github.com/simeronAI/marlin"
+  ],
+  [
+   "Why is everyone making the same game?",
+   "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/"
   ]
  ]
 }
