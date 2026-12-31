@@ -23,29 +23,29 @@
   "simgents": 0
  },
  "plant": {
-  "waterings": 7,
-  "last": "2026-12-30"
+  "waterings": 8,
+  "last": "2026-12-31"
  },
  "news": [
   [
-   "Ladybird is now available for Windows",
-   "https://ladybird.org/posts/windows-alpha/"
-  ],
-  [
-   "How LLMs work, an intuitive and visual guide",
-   "https://www.jonathanlhuang.com/llms/"
+   "ChatGPT Desktop uploads local code with training and analytics off",
+   "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
   ],
   [
    "Cryptographic Algorithm Transitions",
    "https://csrc.nist.gov/projects/crypto-transitions"
   ],
   [
-   "Shrooms.md - recreational drugs for your agent",
-   "https://github.com/xraymemory/shrooms.md"
+   "Most frontier labs are tracking you, and you cannot stop them",
+   "https://awfulaitools.com/blog"
   ],
   [
-   "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-   "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+   "Computer, Please",
+   "https://computerplease.dev/"
+  ],
+  [
+   "US enacts first law banning prediction market contracts tied to war, terrorism",
+   "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html"
   ]
  ]
 }
