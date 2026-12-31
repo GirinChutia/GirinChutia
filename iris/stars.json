@@ -28,24 +28,24 @@
  },
  "news": [
   [
-   "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-   "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072"
-  ],
-  [
    "Ladybird is now available for Windows",
    "https://ladybird.org/posts/windows-alpha/"
   ],
   [
-   "'I'd like to speak to a human.' In California, that will soon be a right",
-   "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
-  ],
-  [
-   "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-   "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to"
-  ],
-  [
    "How LLMs work, an intuitive and visual guide",
    "https://www.jonathanlhuang.com/llms/"
+  ],
+  [
+   "Cryptographic Algorithm Transitions",
+   "https://csrc.nist.gov/projects/crypto-transitions"
+  ],
+  [
+   "Shrooms.md - recreational drugs for your agent",
+   "https://github.com/xraymemory/shrooms.md"
+  ],
+  [
+   "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
   ]
  ]
 }
