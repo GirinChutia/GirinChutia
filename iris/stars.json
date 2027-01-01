@@ -20,32 +20,33 @@
   "fastapi_object_detection": 0,
   "iris-companion": 0,
   "mAP-from-scratch": 0,
-  "simgents": 0
+  "simgents": 0,
+  "tracky": 0
  },
  "plant": {
-  "waterings": 8,
-  "last": "2026-12-31"
+  "waterings": 10,
+  "last": "2027-01-02"
  },
  "news": [
-  [
-   "Grok 5",
-   "https://spacexsi.com/news/grok-5"
-  ],
-  [
-   "Claude Sift Beacon Evidence",
-   "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-  ],
   [
    "River-1-Base: 2.66T-parameter open-weight model",
    "https://river.ai/river-1-base"
   ],
   [
-   "The Last Shelf - A Project to Decentralize Anna's Archive",
-   "https://thelastshelf.org/"
+   "localhost has automatic subdomains",
+   "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
   ],
   [
-   "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-   "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+   "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+   "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
+  ],
+  [
+   "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
+  ],
+  [
+   "TRELLIS.3",
+   "https://microsoft.github.io/TRELLIS.3/"
   ]
  ]
 }
