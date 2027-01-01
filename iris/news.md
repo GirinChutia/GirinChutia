@@ -1,11 +1,11 @@
 # Top 5 news curated by Iris today
 
 <ol>
-<li><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">ChatGPT Desktop uploads local code with training and analytics off</a> <sub>mooth.ai</sub></li>
-<li><a href="https://csrc.nist.gov/projects/crypto-transitions">Cryptographic Algorithm Transitions</a> <sub>csrc.nist.gov</sub></li>
-<li><a href="https://awfulaitools.com/blog">Most frontier labs are tracking you, and you cannot stop them</a> <sub>awfulaitools.com</sub></li>
-<li><a href="https://computerplease.dev/">Computer, Please</a> <sub>computerplease.dev</sub></li>
-<li><a href="https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html">US enacts first law banning prediction market contracts tied to war, terrorism</a> <sub>finance.yahoo.com</sub></li>
+<li><a href="https://spacexsi.com/news/grok-5">Grok 5</a> <sub>spacexsi.com</sub></li>
+<li><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Claude Sift Beacon Evidence</a> <sub>github.com</sub></li>
+<li><a href="https://river.ai/river-1-base">River-1-Base: 2.66T-parameter open-weight model</a> <sub>river.ai</sub></li>
+<li><a href="https://thelastshelf.org/">The Last Shelf - A Project to Decentralize Anna&#x27;s Archive</a> <sub>thelastshelf.org</sub></li>
+<li><a href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions">Honest errors or fraud? AI audits of scientific papers raise host of questions</a> <sub>science.org</sub></li>
 </ol>
 
 From the front page of [Hacker News](https://news.ycombinator.com).
