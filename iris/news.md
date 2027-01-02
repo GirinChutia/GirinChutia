@@ -2,10 +2,10 @@
 
 <ol>
 <li><a href="https://river.ai/river-1-base">River-1-Base: 2.66T-parameter open-weight model</a> <sub>river.ai</sub></li>
-<li><a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/">localhost has automatic subdomains</a> <sub>charemza.name</sub></li>
-<li><a href="https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/">Dow dumped record amount of likely cancer-causing toxin into Mississippi River</a> <sub>floodlightnews.org</sub></li>
-<li><a href="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/">Silicon Valley&#x27;s obsession with AI looks a lot like religion (2024)</a> <sub>thereader.mitpress.mit.edu</sub></li>
 <li><a href="https://microsoft.github.io/TRELLIS.3/">TRELLIS.3</a> <sub>microsoft.github.io</sub></li>
+<li><a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">What if the bottleneck is software demand, not supply?</a> <sub>codemanship.wordpress.com</sub></li>
+<li><a href="https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html">Stewart Brand has died</a> <sub>nytimes.com</sub></li>
+<li><a href="https://timjansen.id/p/feed/post/21">The frustrations of Show HN in the AI age</a> <sub>timjansen.id</sub></li>
 </ol>
 
 From the front page of [Hacker News](https://news.ycombinator.com).
